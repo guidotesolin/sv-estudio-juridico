@@ -159,7 +159,7 @@ implementation for every page.
 | `/expediente` | Review of an ongoing case file: what the review covers, fixed fee, scope disclaimer, CTA to the Cal.com "Revisión de expediente" event. |
 | `/estudio` | About the firm: profile, experience, training, how they work. Portrait slot. |
 | `/preguntas` | FAQ: costs and JUS, consultation fee, installments, timelines, jurisdictions, documentation, in-person vs remote. |
-| Footer (all pages) | WhatsApp, email, "Atención presencial y remota · Santa Fe", privacy note, legal disclaimer. |
+| Footer (all pages) | WhatsApp, email, Instagram and Facebook (new tab), privacy note, legal disclaimer. |
 
 ### Draft copy per area
 

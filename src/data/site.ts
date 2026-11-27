@@ -8,6 +8,8 @@ export const email = "estudiojuridicovidoni@gmail.com";
 
 export const instagramUrl = "https://www.instagram.com/estudiovidoni/";
 
+export const facebookUrl = "https://www.facebook.com/estudiovidoni";
+
 export const calUsername = "estudiovidoni";
 
 export const calEventSlugs = [

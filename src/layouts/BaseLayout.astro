@@ -2,7 +2,13 @@
 import { getCollection } from "astro:content";
 import "../styles/global.css";
 import Button from "../components/Button.astro";
-import { email, instagramUrl, whatsappNumber, whatsappUrl } from "../data/site";
+import {
+  email,
+  facebookUrl,
+  instagramUrl,
+  whatsappNumber,
+  whatsappUrl,
+} from "../data/site";
 import { calUrl } from "../lib/booking";
 
 interface Props {
@@ -43,7 +49,7 @@ const legalService = {
     addressCountry: "AR",
   },
   areaServed: "Santa Fe, Argentina",
-  sameAs: [instagramUrl],
+  sameAs: [instagramUrl, facebookUrl],
 };
 
 // Same source and order as the home's area cards, so the footer and the cards can't drift apart.
@@ -202,7 +208,12 @@ const navLinks = [
                 </a>
               </li>
               <li>
-                <a class="contact-link" href={instagramUrl}>
+                <a
+                  class="contact-link"
+                  href={instagramUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
                   <svg
                     class="contact-icon"
                     viewBox="0 0 24 24"
@@ -222,7 +233,30 @@ const navLinks = [
                   <span>Instagram</span>
                 </a>
               </li>
-              <li>Atención presencial y remota · Santa Fe</li>
+              <li>
+                <a
+                  class="contact-link"
+                  href={facebookUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <svg
+                    class="contact-icon"
+                    viewBox="0 0 24 24"
+                    width="18"
+                    height="18"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.75"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M7 10v4h3v7h4v-7h3l1-4h-4V8a1 1 0 0 1 1-1h3V3h-3a5 5 0 0 0-5 5v2H7" />
+                  </svg>
+                  <span>Facebook</span>
+                </a>
+              </li>
             </ul>
           </div>
         </div>
